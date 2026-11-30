@@ -926,6 +926,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C5369659"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 31.75 -194.92 0)
 			(effects

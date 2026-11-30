@@ -21,6 +21,15 @@
     		(hide yes)
     	)
     )
+		(property "LCSC" "C82466"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.onsemi.com/pub/Collateral/BAS21HT1-D.PDF" (at 11.43 -197.46 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -841,6 +850,15 @@
     		(hide yes)
     	)
     )
+		(property "LCSC" "C235983"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF" (at 10.16 -193.65 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -2644,6 +2662,15 @@
     		(hide yes)
     	)
     )
+		(property "LCSC" "C83327"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "http://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smbj_datasheet.pdf.pdf" (at 12.7 -193.65 0)
       (effects (font (size 1.27 1.27)) (justify left bottom) hide)
     )
@@ -4005,6 +4032,15 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17301633"
 			(at 0 0 0)
 			(effects
 				(font

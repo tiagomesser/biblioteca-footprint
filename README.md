@@ -37,9 +37,9 @@ O arquivo `componentes.csv` (separador `;`) registra símbolo, footprint, fabric
 
 Os campos ocultos `FT Rotation Offset` e `FT Position Offset` (lidos pelo plugin Fabrication Toolkit) guardam as correções de rotação e de posição já validadas na fabricação. Os mesmos valores constam das colunas `rotacao_jlc` e `offset_jlc` do CSV. As correções valem para o footprint indicado; ao trocar o footprint, revisá-las.
 
-## Catálogo JLC
+## Código LCSC
 
-`catalogo-jlc.csv` (separador `;`) lista as peças do catálogo JLC já usadas nos projetos, inclusive passivos genéricos: código LCSC, MPN, fabricante, encapsulamento, tipo (Basic/Extended), preço unitário em USD com a data da cotação, categoria, projetos e link. Consultar este arquivo ao escolher componentes; preço e tipo mudam com o tempo e devem ser reconferidos no site antes do pedido. Os símbolos da biblioteca presentes no catálogo têm o campo oculto `LCSC`.
+Os símbolos já usados em montagens na JLC têm o campo oculto `LCSC` com o código da peça. Preço, estoque e tipo (Basic/Extended) devem ser consultados no catálogo da JLC no momento do pedido.
 
 ## Inclusão de novo componente
 

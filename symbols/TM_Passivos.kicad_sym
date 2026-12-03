@@ -402,6 +402,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C3802366"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/mkp_mfp/data_sheet/20/20/db/fc_2009/mkp_b32651_658.pdf"
 			(at 8.89 -196.19 0)
 			(show_name no)
@@ -2238,6 +2247,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C79382"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=BLM21PG121SN1%23"
 			(at 16.51 -194.92 0)
 			(show_name no)
@@ -3101,6 +3119,15 @@
     		(hide yes)
     	)
     )
+		(property "LCSC" "C52923"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property
       "Datasheet"
       "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A105KA5NQNC_1uF-105-10-25V_C52923.html"
@@ -4632,6 +4659,15 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7030204"
 			(at 0 0 0)
 			(effects
 				(font

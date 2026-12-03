@@ -234,6 +234,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C17638197"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Phoenix%20Contact%20PDFs/ZFKDS_10-10,00_15,00.pdf"
 			(at 16.51 -194.92 0)
 			(show_name no)

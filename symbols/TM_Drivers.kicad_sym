@@ -46,6 +46,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C17453854"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "FT Rotation Offset" "-90"
 			(at 0 0 0)
 			(effects

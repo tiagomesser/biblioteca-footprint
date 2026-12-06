@@ -170,7 +170,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLC Part Number" "C6022219"
+		(property "LCSC" "C6022219"
 			(at 0 0 0)
 			(effects
 				(font
@@ -955,7 +955,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLC Part #" "C5369659"
+		(property "LCSC" "C5369659"
 			(at 31.75 -494.92 0)
 			(effects
 				(font
@@ -1375,29 +1375,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C5369897"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "MGJ2D121505SC"
+		(property "LCSC" "C5369897"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

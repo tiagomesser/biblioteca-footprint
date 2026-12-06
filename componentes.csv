@@ -111,3 +111,4 @@ TM_Potencia:VT5202-M3_4W;Package_TO_SOT_THT:TO-220-2_Vertical;Vishay;Em avaliaç
 ;TM_Conectores:Connector-mola-9-posições;;Produção;modulo-chaveamento rev3;;;;Footprint usado com símbolo genérico;
 ;TM_Conectores:KF250NH-5.0-2P;;Produção;placa-controle-v0;;;;Footprint usado com símbolo genérico;
 ;TM_Conectores:BX-XH2.54-2PZZ;;Produção;placa-controle-v0;;;;Footprint usado com símbolo genérico;
+TM_Potencia:JYT90F-SH-DC12V-C;TM_Potencia:JYT90F-SH-DC12V-C;JIEYING RELAY;Em avaliação;dual-bridge-3-mosfets (pré-carga);;;LCSC C17702453;Relé de potência SPDT 12 V, 30 A;dual-bridge-3-mosfets/JLCImport

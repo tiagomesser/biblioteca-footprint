@@ -1,0 +1,216 @@
+(footprint "PWRM-TH_MGJ2DXXXXXXSC"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Conversor DC-DC isolado 2 W SIP-7 (pinos 1, 2, 5, 6, 7), Murata MGJ2D / YLPTEC MGJ2D121505SC; corpo 19,65 x 10,05 mm")
+	(tags "MGJ2 SIP7 DC-DC isolado")
+	(property "Reference" "U?"
+		(at 0 -4.029999999999999 0)
+		(layer "F.SilkS")
+		(uuid "2e4d36d4-01e0-4e83-80ed-c51f9102eeae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PWRM-TH_MGJ2DXXXXXXSC"
+		(at 0 9.020000000000001 0)
+		(layer "F.Fab")
+		(uuid "6c16bf0a-7b0d-474a-a052-0a21dc6f58e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://power.murata.com/pub/data/power/ncl/kdc_mgj2.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1971e15d-5e36-4b7e-85e3-55e13e3e7750")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "458675fa-eea7-4945-b6e6-f3fca2e9bf68")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -9.89 -2.53)
+		(end 9.76 -2.53)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d64cacaf-6d97-459a-87c8-fc4d3c3e55f6")
+	)
+	(fp_line
+		(start 9.76 -2.53)
+		(end 9.76 7.52)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c4426928-bf56-4b5b-a7b1-d3299016e4da")
+	)
+	(fp_line
+		(start 9.76 7.52)
+		(end -9.89 7.52)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8928bb3a-a9bc-4881-87f6-9f72b0ffe9d7")
+	)
+	(fp_line
+		(start -9.89 7.52)
+		(end -9.89 -2.53)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "999a5b8c-0aec-4188-aea0-51af437bff60")
+	)
+	(fp_line
+		(start -10.01 -2.65)
+		(end 9.88 -2.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "418ef971-a00a-467d-be10-9147e26efb8a")
+	)
+	(fp_line
+		(start 9.88 -2.65)
+		(end 9.88 7.64)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bcd9e9a2-1f62-4a00-bb96-3d942cccc9c7")
+	)
+	(fp_line
+		(start 9.88 7.64)
+		(end -10.01 7.64)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b861403-5e3f-48f2-9694-0c9f3f67dacc")
+	)
+	(fp_line
+		(start -10.01 7.64)
+		(end -10.01 -2.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0014598d-6fff-4a98-a124-17cf0e1ce899")
+	)
+	(fp_line
+		(start -10.39 -3.03)
+		(end 10.26 -3.03)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "51e6a263-c674-4906-904b-246a19310bbd")
+	)
+	(fp_line
+		(start 10.26 -3.03)
+		(end 10.26 8.02)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "434efd8c-91a0-446c-bae7-5b6bd6801bf4")
+	)
+	(fp_line
+		(start 10.26 8.02)
+		(end -10.39 8.02)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aeb5b5fd-22eb-4a80-82e6-e1a2d53d0d4e")
+	)
+	(fp_line
+		(start -10.39 8.02)
+		(end -10.39 -3.03)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8052c690-63de-4fd6-a827-b401dbf57859")
+	)
+	(pad "1" thru_hole rect
+		(at -7.62 0)
+		(size 1.75 1.75)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d2e059d9-8ecc-42e1-ac33-6c8ab16686f5")
+	)
+	(pad "2" thru_hole circle
+		(at -5.08 0)
+		(size 1.75 1.75)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ee5c9e65-5b3c-440e-b81b-1038ac531220")
+	)
+	(pad "5" thru_hole circle
+		(at 2.54 0)
+		(size 1.75 1.75)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "88a7291c-7503-44ee-90f2-229a98521d5a")
+	)
+	(pad "6" thru_hole circle
+		(at 5.08 0)
+		(size 1.75 1.75)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "07a0b3ff-c61d-4987-89a7-97f7bff97def")
+	)
+	(pad "7" thru_hole circle
+		(at 7.62 0)
+		(size 1.75 1.75)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "798db0fb-580e-40ed-8544-5a6d7791c99e")
+	)
+	(embedded_fonts no)
+)

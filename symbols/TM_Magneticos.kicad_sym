@@ -165,7 +165,7 @@
 				)
 			)
 		)
-		(property "JLC PART#" "C5158067"
+		(property "LCSC" "C5158067"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

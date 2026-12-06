@@ -112,3 +112,4 @@ TM_Potencia:VT5202-M3_4W;Package_TO_SOT_THT:TO-220-2_Vertical;Vishay;Em avaliaç
 ;TM_Conectores:KF250NH-5.0-2P;;Produção;placa-controle-v0;;;;Footprint usado com símbolo genérico;
 ;TM_Conectores:BX-XH2.54-2PZZ;;Produção;placa-controle-v0;;;;Footprint usado com símbolo genérico;
 TM_Fontes:MGJ2D121505SC;TM_Fontes:PWRM-TH_MGJ2DXXXXXXSC;YLPTEC (equivalente Murata);Em avaliação;driver-controle;;;"LCSC C5369897; substitui A1215D-2WR3 (gate +15/-5 V). Pinos 1,2,5,6,7.";Conversor DC-DC isolado 2 W, 12 V para +15/-5 V, SIP-7;pcbparts (LCSC) + Murata MGJ2
+TM_Potencia:JYT90F-SH-DC12V-C;TM_Potencia:JYT90F-SH-DC12V-C;JIEYING RELAY;Em avaliação;dual-bridge-3-mosfets (pré-carga);;;LCSC C17702453;Relé de potência SPDT 12 V, 30 A;dual-bridge-3-mosfets/JLCImport

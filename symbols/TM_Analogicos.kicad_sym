@@ -24,6 +24,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "AMC1301DWVR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1912111437_Texas-Instruments-AMC1301DWVR_C190273.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -162,6 +171,24 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AMC1311BDWVR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(effects
 				(font
@@ -454,6 +481,33 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "INA180A3IDBVT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2877844"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property
       "Datasheet"
       "https://www.lcsc.com/datasheet/C2877844.pdf"
@@ -549,6 +603,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "INA181A1IDCKR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://cn.bing.com/search?q=datasheet： LM66100DCKT" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -657,6 +720,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "LM2904WYDT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://datasheet.lcsc.com/szlcsc/STMicroelectronics-LM2904WYDT_C105410.pdf" (at 67.31 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -739,6 +820,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "MCP9700T-E/TT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1809192127_Microchip-Tech-MCP9700T-E-TT_C42288.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -857,6 +947,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "NE555DR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1150,6 +1258,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "OPA2388IDR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=26&gotoUrl=http://www.ti.com/lit/gpn/opa388" (at 26.67 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -1243,6 +1369,33 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "TLV3201AIDBVT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C83561"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property
       "Datasheet"
       "https://lcsc.com/product-detail/Analog-Comparators_TI_TLV3201AIDBVT_TLV3201AIDBVT_C83561.html"
@@ -1394,6 +1547,24 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TLV9001QDBVRQ1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1640,6 +1811,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TLV9002IDR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1931,6 +2120,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TLV9002QDRQ1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(effects
 				(font

@@ -37,6 +37,10 @@ O arquivo `componentes.csv` (separador `;`) registra símbolo, footprint, fabric
 
 Os campos ocultos `FT Rotation Offset` e `FT Position Offset` (lidos pelo plugin Fabrication Toolkit) guardam as correções de rotação e de posição já validadas na fabricação. Os mesmos valores constam das colunas `rotacao_jlc` e `offset_jlc` do CSV. As correções valem para o footprint indicado; ao trocar o footprint, revisá-las.
 
+## Códigos de fabricante e LCSC
+
+Cada componente real tem os campos ocultos `MPN` (código do fabricante) e `Manufacturer`, usados para buscar a peça na Mouser, na DigiKey e na JLC; os campos originais dos importadores foram mantidos. Os símbolos já usados em montagens na JLC têm o campo oculto `LCSC` com o código da peça. Preço, estoque e tipo (Basic/Extended) devem ser consultados no catálogo da JLC no momento do pedido.
+
 ## Inclusão de novo componente
 
 Adicionar o símbolo na categoria adequada, o footprint em `footprints/TM_<Categoria>.pretty`, o modelo 3D em `3dmodels/TM_<Categoria>.3dshapes` com caminho `${TM_LIB}/3dmodels/...`, preencher `Status = Em avaliação` e incluir a linha no CSV.

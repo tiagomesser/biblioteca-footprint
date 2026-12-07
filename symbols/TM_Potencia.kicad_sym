@@ -21,6 +21,33 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "BAS21HT1G"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C82466"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.onsemi.com/pub/Collateral/BAS21HT1-D.PDF" (at 11.43 -197.46 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -107,6 +134,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "BZT52C3V9S"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404291654_hongjiacheng-BZT52C3V9S_C22375299.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -192,6 +228,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "IKW40N65ES5"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon Technologies"
 			(at 0 0 0)
 			(effects
 				(font
@@ -471,6 +525,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "IPP110N20N3 G"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon"
 			(at 0 0 0)
 			(effects
 				(font
@@ -782,6 +854,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "IRF200P222"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://componentsearchengine.com/Datasheets/1/IRF200P222.pdf" (at 16.51 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -841,6 +931,33 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "MM3Z10VST1G"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C235983"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF" (at 10.16 -193.65 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -940,6 +1057,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "MURS160HE3_A/H"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.vishay.com/docs/88688/murs140.pdf" (at 11.43 -197.46 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -1048,6 +1183,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "NRVUS220VT3G-GA01"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "onsemi"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1279,6 +1432,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "NSVBAS21HT1G"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "onsemi"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://www.onsemi.com/products/discrete-power-modules/small-signal-switching-diodes/BAS21HT"
 			(at 11.43 -197.46 0)
 			(show_name no)
@@ -1469,6 +1640,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "PMEG10020ELRX"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG10020ELR.pdf" (at 12.7 -193.65 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -1584,6 +1773,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "PMEG100V060ELPEZ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG100V060ELPE.pdf" (at 19.05 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -1668,6 +1875,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PU6BBH"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Taiwan Semiconductor"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1891,6 +2116,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RB080AR-40T7R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "ROHM Semiconductor"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2137,6 +2380,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "S10MCH"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Taiwan Semiconductor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/S10GCH%20SERIES_A2102.pdf" (at 11.43 -197.46 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -2242,6 +2503,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SBR40U300CTB"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2454,6 +2733,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "SD0805S020S0R5"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Kyocera AVX"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://datasheets.kyocera-avx.com/schottky.pdf"
 			(at 11.43 -197.46 0)
 			(show_name no)
@@ -2644,6 +2941,33 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "SMBJ18CA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "LITTELFUSE"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C83327"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "http://www.littelfuse.com/~/media/electronics/datasheets/tvs_diodes/littelfuse_tvs_diode_smbj_datasheet.pdf.pdf" (at 12.7 -193.65 0)
       (effects (font (size 1.27 1.27)) (justify left bottom) hide)
     )
@@ -2790,6 +3114,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SMCJ120A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "LITTELFUSE"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3012,6 +3354,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "STPS1L30A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "http://www.st.com/web/en/resource/technical/document/datasheet/CD00001323.pdf" (at 11.43 -197.46 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -3117,6 +3477,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "STTH1002CB-TR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3296,6 +3674,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "STTH112A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "http://www.st.com/web/en/resource/technical/document/datasheet/CD00003260.pdf" (at 11.43 -197.46 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -3379,6 +3775,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "STTH8R06D"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.st.com/resource/en/datasheet/stth8r06.pdf" (at 11.43 -197.46 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -3465,6 +3879,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "TPH2R608NH,L1Q(M"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2306061458_TOSHIBA-TPH2R608NH-L1Q-M_C5379811.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -3603,6 +4026,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "V35PW22HM3/I"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3812,6 +4253,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "VBT5202-M3/4W"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://www.vishay.com/docs/87700/vt5202-m3.pdf"
 			(at 19.05 -194.92 0)
 			(show_name no)
@@ -4005,6 +4464,33 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "VS-8EWS12STR-M3"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17301633"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4209,6 +4695,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "VT5202-M3/4W"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(effects
 				(font

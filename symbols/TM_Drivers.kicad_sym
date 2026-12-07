@@ -46,6 +46,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "1ED3321MC12NXUMA1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17453854"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "FT Rotation Offset" "-90"
 			(at 0 0 0)
 			(effects
@@ -460,6 +487,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "1EDI3023ASXUMA1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.infineon.com/dgdl/Infineon-1EDI3023AS-DataSheet-v01_10-EN.pdf?fileId=5546d4627956d53f01798965e8a90c57" (at 34.29 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -600,6 +645,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "1EDI3051ASXUMA1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon Technologies"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1323,6 +1386,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "2EDS8265H"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Infineon-Technologies-2EDS8265H_C533091.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -1471,6 +1543,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "2EDS8265HXUMA2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.infineon.com/cms/en/product/power/gate-driver-ics/?" (at 31.75 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -1585,6 +1675,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "6EDL7141XUMA1"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404071824_Infineon-Technologies-6EDL7141XUMA1_C3655737.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -1868,6 +1967,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "UCC21520DWR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2006102223_Texas-Instruments-UCC21520DWR_C601651.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )

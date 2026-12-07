@@ -24,6 +24,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "B1215S-2W"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2408261501_YLPTEC-B1215S-2W_C22751264.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -135,6 +144,15 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "DCWN06A-15"
 			(at 0 0 0)
 			(effects
 				(font
@@ -359,6 +377,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "RS6-2415D"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "RECOM Power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.recom-power.com/pdf/Econoline/RS6.pdf" (at 21.59 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -448,6 +484,24 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TEC 3-1223"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Traco Power"
 			(at 0 0 0)
 			(effects
 				(font
@@ -715,6 +769,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "TMH 1205S"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Traco Power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://tracopower.com/tmh-datasheet/"
 			(at 29.21 -194.92 0)
 			(show_name no)
@@ -918,6 +990,33 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "WRA1215S-3WR2"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "MORNSUN"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5369659"
 			(at 0 0 0)
 			(effects
 				(font

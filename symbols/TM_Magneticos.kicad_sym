@@ -21,6 +21,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "750311856"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Wurth Elektronik"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://componentsearchengine.com/Datasheets/1/750311856.pdf" (at 19.05 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -135,6 +153,15 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PDMCAT953-102MLN"
 			(at 0 0 0)
 			(effects
 				(font
@@ -287,6 +314,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "SMNR4020-22UH"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2108131530_SXN-Shun-Xiang-Nuo-Elec-SMNR4020-22UH_C135264.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -376,6 +412,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SPM6530T-2R2M-HZ"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
 			(at 0 0 0)
 			(effects
 				(font

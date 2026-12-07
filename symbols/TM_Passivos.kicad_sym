@@ -54,6 +54,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "3550120RJT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 13.97 -196.19 0)
 			(show_name no)
@@ -207,6 +225,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "B32529C0474K289"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/mkt/data_sheet/20/20/db/fc_2009/b32520_529.pdf" (at 8.89 -196.19 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -288,6 +324,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "B32529C105K189"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://en.tdk.eu/inf/20/20/db/fc_2009/B32520_529.pdf" (at 8.89 -196.19 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -394,6 +448,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "B32652A3105J000"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
 			(at 0 0 0)
 			(effects
 				(font
@@ -634,6 +706,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "B32652A3824J000"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/mkp_mfp/data_sheet/20/20/db/fc_2009/mkp_b32651_658.pdf"
 			(at 8.89 -196.19 0)
 			(show_name no)
@@ -849,6 +939,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "B32653A3225J000"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1080,6 +1188,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "B32654A3475J000"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/mkp_mfp/data_sheet/20/20/db/fc_2009/mkp_b32651_658.pdf"
 			(at 8.89 -196.19 0)
 			(show_name no)
@@ -1295,6 +1421,24 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "B32674D3106K"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1526,6 +1670,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "B32674D3475K"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://www.tdk-electronics.tdk.com/inf/20/20/db/fc_2009/MKP_B32674_678.pdf"
 			(at 8.89 -196.19 0)
 			(show_name no)
@@ -1738,6 +1900,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "B32676G3356K000"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1965,6 +2145,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "B32678G6256K000"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/mkp_mfp/data_sheet/20/20/db/fc_2009/mkp_b32674_678.pdf"
 			(at 16.51 -194.92 0)
 			(show_name no)
@@ -2154,6 +2352,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "B32776Z4506K000"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/film/mkp_mfp/data_sheet/20/20/ds/mkp_b32774xyz_778xyz.pdf" (at 16.51 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -2239,6 +2455,24 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "BLM21PG121SN1D"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2461,6 +2695,24 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "C3216C0G2J102J085AA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2692,6 +2944,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "C3216C0G2J103J160AA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_midvoltage_en.pdf"
 			(at 8.89 -196.19 0)
 			(show_name no)
@@ -2915,6 +3185,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CGA5L4C0G2J103J160AA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 8.89 -196.19 0)
 			(show_name no)
@@ -3119,6 +3407,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C52923"
 			(at 0 0 0)
 			(effects
@@ -3246,6 +3552,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "CRCW121010R0FKEAHP"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property
       "Datasheet"
       "https://www.lcsc.com/datasheet/C844442.pdf"
@@ -3343,6 +3667,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "DTO025C220R0JTE3"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3547,6 +3889,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "EEH-AZA1H470B"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3801,6 +4161,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "EEH-ZC1V680XP"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDD0000/ABA0000C1234.pdf"
 			(at 8.89 -196.19 0)
 			(show_name no)
@@ -4047,6 +4425,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "EKXJ201ELL331MMN3S"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Chemi-Con"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-DGA21/2010896.pdf"
 			(at 8.89 -196.19 0)
 			(show_name no)
@@ -4237,6 +4633,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "EKXJ201ELL561MM50S"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Chemi-Con"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://componentsearchengine.com/Datasheets/1/EKXJ201ELL561MM50S.pdf" (at 8.89 -196.19 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -4338,6 +4752,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "ERS1JM471K20OT"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_AISHI-Aihua-Group-ERS1JM471K20OT_C106675.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -4440,6 +4863,24 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "MOV-14D121K"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4659,6 +5100,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PWR263S-35-1R00JE"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4895,6 +5354,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "PWR263S-35-2R00F"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/2/PWR263S-35-2R00F.pdf"
 			(at 16.51 -194.92 0)
 			(show_name no)
@@ -5069,6 +5546,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "SEWF3920F1L00P9"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311231505_RESI-SEWF3920F1L00P9_C5224161.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )

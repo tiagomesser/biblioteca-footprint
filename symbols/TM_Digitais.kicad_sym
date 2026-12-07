@@ -21,6 +21,15 @@
     		(hide yes)
     	)
     )
+		(property "Manufacturer" "Toshiba"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "MF" "Toshiba" (id 4) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
@@ -1077,6 +1086,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "COM20020I3V-DZD-TR"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Microchip Technology"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "COM20020I3V-DZD-TR" (id 3) (at 0 0 0)
       (effects (font (size 1.27 1.27) italic) hide)
     )
@@ -1269,6 +1296,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "RP2040"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Raspberry Pi"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property
       "LCSC Part"
       "C2040"
@@ -1646,6 +1691,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "S7A3305-106.250-P-X-M"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Aker Technology USA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "MF" "Aker Technology USA" (id 4) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
@@ -3628,6 +3691,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "STM32F407VET6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "http://www.st.com/web/en/resource/technical/document/datasheet/DM00037051.pdf" (at 72.39 -184.76 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -4075,6 +4156,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "TXS0108EPWRG4"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "MF" "Texas Instruments" (id 4) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
@@ -4290,6 +4389,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "X1G0044810008"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2404180925_Seiko-Epson-X1G0044810008_C70520.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )

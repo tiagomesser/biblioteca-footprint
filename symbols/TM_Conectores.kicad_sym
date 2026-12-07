@@ -51,6 +51,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "1098174"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Phoenix Contact"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://www.phoenixcontact.com/en-pc/products/pcb-terminal-block-lpta-6-1-75-1098174"
 			(at 16.51 -194.92 0)
 			(show_name no)
@@ -226,6 +244,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "1987054"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Phoenix Contact"
 			(at 0 0 0)
 			(effects
 				(font
@@ -432,6 +468,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "2606-1101"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Wago"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.wago.com/2606-1101" (at 21.59 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -515,6 +569,24 @@
 			)
 		)
 		(property "Status" "Produção"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "43045-0800"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Molex"
 			(at 0 0 0)
 			(effects
 				(font
@@ -815,6 +887,24 @@
 			)
 		)
 		(property "Status" "Em avaliação"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "502352-0700"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Molex"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1132,6 +1222,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "502352-0800"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Molex"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/502352-0800.pdf"
 			(at 19.05 -194.92 0)
 			(show_name no)
@@ -1429,6 +1537,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "AMT0450001DB0000G"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Amphenol"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://www.anytek.com.cn/Upload/AMT45001DB-352489b0842f431da6f1e883ac379f05.pdf" (at 16.51 -194.92 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
@@ -1492,6 +1618,24 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "CRJ049-1-TH"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Same Sky"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "MF" "Same Sky" (id 4) (at 0 0 0)
       (effects (font (size 1.27 1.27)) (justify bottom) hide)
     )
@@ -1591,6 +1735,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "T44007"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309201639_XFCN-T44007_C481455.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
@@ -1694,6 +1847,15 @@
     		(hide yes)
     	)
     )
+		(property "MPN" "T66145145-1500"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
     (property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312251759_XFCN-T66145145-1500_C19724526.pdf" (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )

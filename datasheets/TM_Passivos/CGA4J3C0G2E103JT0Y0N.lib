@@ -1,0 +1,11 @@
+* TDK CGA4J3C0G2E103JT0Y0N (JLC C193080) - MLCC 10 nF +/-5 %, C0G, 250 V, 0805 (2012), espessura 1,25 mm, AEC-Q200
+* Parâmetros da folha de caracterização TDK do CGA4J3C0G2E103J125AA (mesma série, dielétrico, tamanho e espessura; 02/07/2019):
+*   ressonância própria ~55 MHz -> ESL = 1/((2*pi*55e6)^2 * 10n) = 0,84 nH
+*   ESR ~1-3 mOhm em 1 MHz, ~5 mOhm em 10 MHz, ~25 mOhm em 50 MHz (adotado 5 mOhm)
+*   C0G: sem variação com polarização CC (0 a 250 V) nem temperatura (< 0,2 %)
+* Pinos: 1 2
+.subckt CGA4J3C0G2E103JT0Y0N 1 2
+Rs 1 a 5m
+Ls a b 0.84n
+C1 b 2 10n
+.ends CGA4J3C0G2E103JT0Y0N

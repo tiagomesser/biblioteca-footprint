@@ -8,6 +8,7 @@ Biblioteca pessoal KiCad (formato KiCad 10) de símbolos, footprints e modelos 3
 symbols/TM_<Categoria>.kicad_sym
 footprints/TM_<Categoria>.pretty/
 3dmodels/TM_<Categoria>.3dshapes/
+datasheets/TM_<Categoria>/  datasheets transcritos em texto (.md) e modelos SPICE (.lib)
 componentes.csv        índice e fonte de verdade do status
 sym-lib-table          tabela de símbolos (modelo)
 fp-lib-table           tabela de footprints (modelo)
@@ -44,3 +45,7 @@ Cada componente real tem os campos ocultos `MPN` (código do fabricante) e `Manu
 ## Inclusão de novo componente
 
 Adicionar o símbolo na categoria adequada, o footprint em `footprints/TM_<Categoria>.pretty`, o modelo 3D em `3dmodels/TM_<Categoria>.3dshapes` com caminho `${TM_LIB}/3dmodels/...`, preencher `Status = Em avaliação` e incluir a linha no CSV.
+
+## Datasheets em texto
+
+A pasta `datasheets/TM_<Categoria>/` guarda, em Markdown, as informações extraídas e traduzidas dos datasheets usados nas análises (um arquivo por MPN, com o nome do MPN), e os modelos SPICE derivados (`.lib`). Cada arquivo indica a fonte e se a transcrição é parcial.
